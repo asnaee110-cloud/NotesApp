@@ -1,0 +1,43 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "title": "My First Note",
+      "content": "Testing JSON Server   with db.json",
+      "color": "bg-yellow-100",
+      "tags": [
+        "test"
+      ],
+      "pinned": false,
+      "archived": false,
+      "stock": 0,
+      "createdAt": "2026-12-03T10:00:00.000Z",
+      "updatedAt": "2026-12-08T06:40:29.245Z"
+    },
+    {
+      "title": "My life",
+      "content": "Yesterday was my review i didn't do my best in that and i feel like i am a loser and i have to pass if i lost in my next review tooo i have to pay money.\nbut my family dont have any money they struggle for my money even for studying i dont know how i will ask them for money i think if i go to degree maybe my family dont have this much debt beacuse of me now they have so many problems because of me .... i have to win thats the only thing i can do for them then i will get a job then do everything i can do to them with my money.................That's My Dream noww............",
+      "color": "bg-green-100",
+      "tags": [],
+      "pinned": false,
+      "stock": 0,
+      "archived": true,
+      "createdAt": "2026-12-08T04:57:05.288Z",
+      "updatedAt": "2026-12-08T04:57:19.929Z",
+      "id": "FQKi0Xzn-Jw"
+    },
+    {
+      "title": "Day 1 of Bridgeon",
+      "content": "i dont know how would my life",
+      "color": "bg-blue-100",
+      "tags": [],
+      "pinned": false,
+      "stock": 0,
+      "archived": false,
+      "createdAt": "2026-12-08T06:41:26.982Z",
+      "updatedAt": "2026-12-08T06:41:33.310Z",
+      "id": "Y9dd3HDqETQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
