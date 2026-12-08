@@ -1,16 +1,98 @@
-# React + Vite
+# 📝 NoteNest – Smart Note Taking App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+NoteNest is a note-taking application built with React. It allows users to create, manage, organize, and search their notes with a simple and user-friendly interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Create new notes
+- Edit and delete notes
+- Pin important notes
+- Archive and unarchive notes
+- Choose different note colors
+- Search notes
+- Sort notes
+- Persistent data storage using JSON Server
+- API integration using Axios
+- State management using React Context API
+- Toast notifications for actions
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Tailwind CSS
+- Axios
+- JSON Server
+- React Context API
+- React Hot Toast
+- HTML
+- CSS
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+NoteNest/
+├── src/
+│   ├── api/
+│   │   └── axios.js
+│   ├── Components/
+│   │   ├── ColorPicker.jsx
+│   │   ├── Header.jsx
+│   │   ├── NoteCard.jsx
+│   │   ├── NoteCreation.jsx
+│   │   ├── NoteList.jsx
+│   │   └── SearchBar.jsx
+│   ├── Context/
+│   │   └── NotesContext.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── db.json
+├── package.json
+└── index.html
+```
+
+## ⚙️ Installation and Setup
+
+1. Clone or download this repository.
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start JSON Server in the first terminal:
+
+```bash
+npm run server
+```
+
+4. Start the React development server in a second terminal:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## 🔗 API
+
+JSON Server provides the notes API:
+
+```text
+http://localhost:3000/notes
+```
+
+## 💡 What I Learned
+
+Through this project, I practiced:
+
+- Managing application state using Context API
+- Performing CRUD operations
+- Integrating REST APIs using Axios
+- Using JSON Server as a backend
+- Organizing React components
+- Managing and displaying dynamic data
+
